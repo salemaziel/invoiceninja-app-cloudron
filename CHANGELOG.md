@@ -4696,3 +4696,6 @@
 
 [1.22.36]
 * Update to salemaziel/invoiceninja v5.14.0-fork.15
+
+[1.22.37]
+* Update to salemaziel/invoiceninja v5.14.1-fork.16
