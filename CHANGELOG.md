@@ -4699,3 +4699,6 @@
 
 [1.22.37]
 * Update to salemaziel/invoiceninja v5.14.1-fork.16
+
+[1.22.38]
+* Update php-base to 8.4-20261202

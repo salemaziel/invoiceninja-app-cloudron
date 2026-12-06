@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM cloudron/php-base:8.4-20261021@sha256:476ced2a7fd301a9cdd5aa8e8604b069215fd9cc829fe1a157829741e61ffb76
+FROM cloudron/php-base:8.4-20261202@sha256:9fae4f644504b2fb050353296fc98b016bca7864166b54acfd3e131a574ee310
 
 RUN mkdir -p /app/code /app/pkg
 WORKDIR /app/code
